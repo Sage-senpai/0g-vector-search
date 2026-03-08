@@ -1,0 +1,32 @@
+{
+  "name": "0g-vector-search",
+  "version": "0.1.0",
+  "description": "Unified Vector Search service for 0G Storage — decentralized HNSW index on 0G's sharded KV layer",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "0g",
+    "vector-search",
+    "hnsw",
+    "decentralized",
+    "web3",
+    "vector-database"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@0glabs/0g-ts-sdk": "^0.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}
